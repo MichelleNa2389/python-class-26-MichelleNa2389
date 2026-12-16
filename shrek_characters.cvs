@@ -1,0 +1,8 @@
+Name,Role,HP,Strength,Magic,Speed,Defense,Wins,Losses
+Shrek,Hero,95,10,3,5,8,2,0
+Fiona,Hero,88,9,6,8,7,1,0
+Donkey,Hero,70,7,9,8,5,0,1
+Lord Farquaad,Enemy,70,5,3,7,4,0,2
+Fairy Godmother,Enemy,85,4,10,6,6,0,0
+Dragon,Enemy,110,10,8,7,9,1,1
+
