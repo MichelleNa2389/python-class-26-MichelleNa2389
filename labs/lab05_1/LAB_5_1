@@ -1,0 +1,74 @@
+#CS 31 Lab Activity 5.1 
+# Michelle Najera
+# October 28, 2026
+
+import nameformat
+
+print()
+nameformat.hello_world()
+
+def main():
+    print()
+    print("Welcome to the name format modual program!")
+    print()
+
+    firstname= input ("What is ur first name? ")
+    print()
+    lastname=input ("What is your last name? ")
+
+    while True:
+        print()
+        print("* * * * Menu * * * *")
+        print("1- Say Hello")
+        print("2- Output Full name")
+        print("3- Output Lastname , First name")
+        print("4- Read Module Documentation")
+        print("5- Exit Program")
+        print()
+        choice= input("what would you like to do? ")
+        print()
+
+        if choice == "1":
+            nameformat.sayhello(firstname)
+        elif choice == "2":
+            nameformat.fullname(firstname,lastname)
+        elif choice == "3":
+            nameformat.lastnamefirst(firstname,lastname)
+        elif choice == "4":
+            print("Documentation")
+            help(nameformat.sayhello)
+            help(nameformat.fullname)
+            help(nameformat.lastnamefirst)
+        elif choice == "5":
+            print("Thank you for using the program!")
+            print()
+            break
+        else: 
+         print()
+         print("Sorry, invalid input. Please try again.")
+         print()
+
+if __name__=="__main__":
+    main()
+
+
+#This is the second page for the code
+# Nameformat.py
+        
+def hello_world():
+    print("Hello Halloween 2026!")
+
+def sayhello(firstname):
+    """Definition: A simple function that takes firstname as input and sats hello to that name."""
+    print(f"Hello there {firstname}. Mighty fine day we're having!")
+    print()
+
+def fullname(firstname,lastname):
+    """Definition: A simple function that takes firstname and lastname input and outputs the first and last name."""
+    print(f"{firstname} {lastname}")
+    print()
+
+def lastnamefirst(firstname,lastname):
+    """Definition: A simple function that takes firstname and lastname input and outputs the last and first name with a comma."""
+    print(f"{lastname}, {firstname}")
+    print()
